@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Allegro REST API usage | EDAXO</title>
+  <meta name="description" content="How EDAXO uses the Allegro REST API for offers, orders, shipping and reporting on its own seller accounts.">
+  <style>
+    :root { color-scheme: light; --ink: #231f20; --accent: #d50d29; --line: #ecd9dc; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: #fff; font: 1rem/1.6 system-ui, sans-serif; }
+    header, main { width: min(66rem, 90%); margin: auto; }
+    header { display: flex; align-items: center; gap: .75rem; padding: 1.4rem 0; border-bottom: 3px solid var(--accent); }
+    .logo { display: block; width: 8.5rem; aspect-ratio: 1375 / 294; overflow: hidden; }
+    .logo img { display: block; width: 123.7%; max-width: none; margin: -10.4% 0 0 -11.85%; }
+    header span { margin-left: auto; color: var(--accent); font-size: .75rem; font-weight: 650; letter-spacing: .1em; text-transform: uppercase; }
+    main { padding-bottom: 4rem; }
+    h1 { font-size: clamp(2.1rem, 5vw, 3.65rem); line-height: 1.1; letter-spacing: -.055em; margin: 1em 0 .45em; text-wrap: balance; }
+    h2 { margin: 2em 0 .3em; font-size: 1.45rem; letter-spacing: -.025em; }
+    p { max-width: 70ch; margin: .4rem 0; color: #4d4446; }
+    h1 + p { font-size: 1.14rem; }
+    table { width: 100%; margin-top: 1.5rem; border-collapse: collapse; text-align: left; }
+    th, td { padding: .95rem 1rem; vertical-align: top; border-bottom: 1px solid var(--line); }
+    th { background: #fbeaed; font-size: .88rem; }
+    td:first-child { font-weight: 650; }
+    td:last-child { width: 36%; }
+    code { display: inline-block; color: var(--accent); font: .85rem/1.65 ui-monospace, monospace; overflow-wrap: anywhere; max-width: 100%; }
+    a { color: var(--accent); text-underline-offset: .2em; font-weight: 600; }
+    @media (max-width: 48rem) {
+      table, tbody, tr, td { display: block; }
+      thead { position: absolute; clip-path: inset(50%); width: 1px; overflow: hidden; }
+      tr { padding: 1rem 0; border-top: 1px solid var(--line); }
+      td { padding: .15rem 0; border: 0; }
+      td:first-child { font-size: 1.15rem; }
+      td:last-child { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="{{ '/' | relative_url }}"><img src="{{ '/assets/edaxo-logo.png' | relative_url }}" alt="EDAXO" width="1701" height="581"></a>
+    <span>API documentation</span>
+  </header>
+  <main>
+    {{ content }}
+  </main>
+</body>
+</html>
